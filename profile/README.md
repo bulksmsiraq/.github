@@ -12,7 +12,7 @@
 
 ### Start here
 - **[api-examples](https://github.com/bulksmsiraq/api-examples)**: v5 examples in cURL, PHP, Laravel, Node.js, Python, C#, Java, plus a Postman collection and every error code
-- **PHP SDK:** `composer require akamomer/bulksmsiraq-sdk-v5` ([source](https://github.com/akamomer/BulkSMSIraqV5-PHP-SDK))
+- **PHP SDK:** `composer require bulksmsiraq/php-sdk` ([source](https://github.com/bulksmsiraq/php-sdk))
 
 ### Contact
 Four Towers, Building A, Floor 8, Ainkawa, Erbil · Technical support (WhatsApp) **+964 750 217 1212** · Sales **+964 750 216 1212** · info@bulksmsiraq.com
